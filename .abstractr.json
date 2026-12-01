@@ -104,7 +104,7 @@
       ],
       "depends_on": [],
       "shared": false,
-      "holds": "Claude Code project config, the shipr deploy config, the sites CLI's local suite config, and repo housekeeping. No code."
+      "holds": "Claude Code project config, the shipr deploy config, the sites CLI's local suite config, and repo housekeeping. No code. .versionr.json (versionr's map of products to paths and version files) lives here too."
     }
   ],
   "rules": {

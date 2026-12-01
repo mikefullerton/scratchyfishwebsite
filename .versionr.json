@@ -1,4 +1,15 @@
 {
+  "shared": [
+    "websites/.npmrc",
+    "websites/external",
+    "websites/package.json",
+    "websites/pnpm-lock.yaml",
+    "websites/pnpm-workspace.yaml",
+    "websites/tools"
+  ],
+  "covered": [
+    "websites"
+  ],
   "products": [
     {
       "name": "scratchyfish",

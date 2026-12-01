@@ -3,7 +3,7 @@
     "command": "git submodule update --init --recursive && (cd websites && pnpm install --frozen-lockfile --prod=false) && cd websites/main && pnpm build"
   },
   "test": {
-    "command": "versionr --json bump --changed --dry-run --base \"${SHIPR_BASE:-HEAD~1}\" | python3 -c 'import json,sys; r=[x[\"product\"] for x in json.load(sys.stdin)[\"results\"] if x[\"action\"]==\"bumped\"]; sys.exit(\"version not bumped: \"+\", \".join(r) if r else 0)' && (cd websites && pnpm install --frozen-lockfile --prod=false && pnpm lint && pnpm typecheck)"
+    "command": "versionr verify --base \"${SHIPR_BASE-HEAD~1}\" --head \"${SHIPR_COMMIT:-HEAD}\" && (cd websites && pnpm install --frozen-lockfile --prod=false && pnpm lint && pnpm typecheck)"
   },
   "targets": {
     "scratchyfish": "vercel"
