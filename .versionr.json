@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "name": "scratchyfish",
+      "path": "websites/main",
+      "version": {
+        "format": "package_json",
+        "file": "websites/main/package.json"
+      },
+      "clis": []
+    }
+  ]
+}

@@ -95,6 +95,7 @@
       "paths": [
         ".claude/",
         ".shipr",
+        ".versionr.json",
         ".sites/",
         ".abstractr.json",
         "README.md",
