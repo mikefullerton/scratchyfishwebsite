@@ -3,7 +3,7 @@
     "command": "git submodule update --init --recursive && (cd websites && pnpm install --frozen-lockfile --prod=false) && cd websites/main && pnpm build"
   },
   "test": {
-    "command": "(cd websites && pnpm install --frozen-lockfile --prod=false && pnpm lint && pnpm typecheck)"
+    "command": "versionr verify --base \"${SHIPR_BASE?shipr exports SHIPR_BASE}\" --head \"${SHIPR_COMMIT:-HEAD}\" && (cd websites && pnpm install --frozen-lockfile --prod=false && pnpm lint && pnpm typecheck)"
   },
   "targets": {
     "scratchyfish": "vercel"
