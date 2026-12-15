@@ -1,7 +1,11 @@
 # Status
 
-Last updated 2026-11-01, after the production cutover. Design:
-[nextjs-on-vercel.md](../designs/nextjs-on-vercel.md).
+Last updated 2026-12-15. Designs: [nextjs-on-vercel.md](../designs/nextjs-on-vercel.md),
+[vocalist-page.md](../designs/vocalist-page.md).
+
+## On main, not yet deployed
+
+- `/vocalist`, the ad for a singer, reached only by its link (version 0.1.3).
 
 ## Done (phase 1)
 
