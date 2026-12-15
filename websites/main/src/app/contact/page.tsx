@@ -1,10 +1,8 @@
 import { MailchimpSignup, Page } from '@/components/Page'
-import { site } from '@/lib/content'
+import { CONTACT_EMAIL, site } from '@/lib/content'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata = pageMetadata({ title: 'Contact', path: '/contact/' })
-
-const EMAIL = 'hello@scratchyfish.com'
 
 const SOCIAL = [
   { url: site.social.instagram, label: 'Instagram' },
@@ -23,7 +21,7 @@ export default function ContactPage() {
             an email.
           </p>
 
-          <a href={`mailto:${EMAIL}`} className="btn contact-email-btn">
+          <a href={`mailto:${CONTACT_EMAIL}`} className="btn contact-email-btn">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="18"
@@ -38,7 +36,7 @@ export default function ContactPage() {
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            {EMAIL}
+            {CONTACT_EMAIL}
           </a>
 
           <div className="contact-social">
