@@ -1,6 +1,6 @@
 # Status
 
-Last updated 2026-12-15. Designs: [nextjs-on-vercel.md](../designs/nextjs-on-vercel.md),
+Last updated 2026-12-17. Designs: [nextjs-on-vercel.md](../designs/nextjs-on-vercel.md),
 [vocalist-page.md](../designs/vocalist-page.md).
 
 ## On main, not yet deployed
@@ -20,10 +20,8 @@ Last updated 2026-12-15. Designs: [nextjs-on-vercel.md](../designs/nextjs-on-ver
 ## Production cutover — done 2026-11-01
 
 - shipr shipped `05a2592` to testing, staging and production (all READY on Vercel).
-- Cloudflare: apex A records now `216.150.1.1` / `216.150.16.1` (GitHub Pages records
-  removed); `www` CNAME → `fdc972f01c2eebcb.vercel-dns-016.com`. MX untouched.
-- `www.scratchyfish.com` 308-redirects to `scratchyfish.com` (set by
-  `tools/provision-vercel.py`, `REDIRECTS`).
+- Cloudflare: the apex and `www` now point at Vercel (GitHub Pages records removed), and `www`
+  308-redirects to the apex. Records: [DNS](../designs/nextjs-on-vercel.md#dns-cloudflare).
 - GitHub Pages is disabled for the repo. The Jekyll site lives on the
   `2026-github-pages-legacy-site` branch.
 - `scratchyfish-testing` now tracks the dev repo's `testing` branch (shipr created it), so
