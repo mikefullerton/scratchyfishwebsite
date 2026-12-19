@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { VideoItem } from '@/components/Cards'
 import { Page } from '@/components/Page'
-import { CONTACT_EMAIL, videos, type Video } from '@/lib/content'
+import { CONTACT_EMAIL, type Video } from '@/lib/content'
 import { pageMetadata } from '@/lib/seo'
 
 const DESCRIPTION =
@@ -21,9 +20,6 @@ const EXAMPLE: Video = {
   youtube_id: '7nFS30KBFuc',
   description: 'The Nirvana song, from For All I Care, the album the trio made with singer Wendy Lewis.',
 }
-
-/** Our own recordings of songs that had a singer before we got to them. */
-const OURS = ['uuJB8g0NWa4', 'CkuTUFnVBO4']
 
 export default function VocalistPage() {
   return (
@@ -94,20 +90,10 @@ export default function VocalistPage() {
 
         <h2>Hear the band</h2>
         <p>
-          We recorded both of these as instrumentals. Try singing over them. There&rsquo;s more on the{' '}
-          <Link href="/video">video page</Link>.
+          We have some recent recordings that we aren&rsquo;t publishing on the web. If you&rsquo;re interested, ask
+          and we&rsquo;ll send you one.
         </p>
-      </div>
 
-      <div className="video-gallery">
-        {videos
-          .filter((video) => OURS.includes(video.youtube_id))
-          .map((video) => (
-            <VideoItem key={video.youtube_id} video={video} />
-          ))}
-      </div>
-
-      <div className="post-single post-body">
         <h2>Get in touch</h2>
         <p>Send us an email with:</p>
         <ul>

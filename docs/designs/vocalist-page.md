@@ -25,6 +25,9 @@ To make it public later, add it to `navigation.json` and the sitemap and drop th
 - Playing an instrument helps but is not required. A few instrumentals may stay in the set.
 - Rehearsal is Wednesdays, 6–9pm, in Campbell, CA. Gigs are to be determined.
 - **No mention of money**, by the owner's instruction.
+- **No links to the band's own recordings.** The recent recordings are not published on the web; the
+  page asks anyone interested to request one. (The page first embedded two of the band's videos and
+  linked `/video`; both were removed on 2026-12-19.)
 
 ## Covers are credited as covers
 
