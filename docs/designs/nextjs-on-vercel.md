@@ -52,7 +52,8 @@ the same arrangement as `fishlamp-testing`.
   (re)links the git repo, sets the production branch, writes `DEPLOYMENT_ENV` (plain) and
   `GH_SUBMODULE_TOKEN` (encrypted; taken from the environment when set, otherwise it verifies the
   project already has one), attaches domains, and prints the DNS records each domain needs.
-  Flags: `--dry-run`, `--only <tier>`, `--skip-domains`. Re-run it whenever repos/branches change.
+  Flags: `--dry-run`, `--only <project>` (a project name, e.g. `scratchyfish-testing`),
+  `--skip-domains`. Re-run it whenever repos/branches change.
 - **`.shipr`** (JSON) declares `targets.scratchyfish = "vercel"`, `adh.vercel_team`, the testing
   environment's repo, and the build/test commands. It replaced the placeholder
   `[targets] name = "kind:vercel"` that `shipr register` had committed. shipr reads it from the

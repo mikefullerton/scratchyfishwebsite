@@ -116,6 +116,9 @@ export interface Shows {
 /** The canonical origin, which every absolute URL (canonical, og:url, sitemap) is built on. */
 export const SITE_URL = 'https://scratchyfish.com'
 
+/** The band's public address, for every "write to us" link. */
+export const CONTACT_EMAIL = 'hello@scratchyfish.com'
+
 /** `_config.yml`'s `description`: the default meta description for every page. */
 export const SITE_DESCRIPTION =
   'Scratchy Fish is a progressive jazz rock band from San Jose, California. Listen to our music, see upcoming shows, and connect with us.'

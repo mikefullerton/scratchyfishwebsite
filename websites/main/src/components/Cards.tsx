@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import type { Show } from '@/lib/content'
+import type { Show, Video } from '@/lib/content'
 import { dayOfMonth, longDate, parseDay, shortMonth, xmlSchema } from '@/lib/dates'
 import { isPastEvent, type Post } from '@/lib/posts'
 
@@ -58,6 +58,28 @@ export function ShowItem({ show, compact = false }: { show: Show; compact?: bool
           Get Tickets
         </a>
       )}
+    </div>
+  )
+}
+
+/** One YouTube video: the player, with its title and description beside it. */
+export function VideoItem({ video }: { video: Video }) {
+  return (
+    <div className="video-item">
+      <div className="video-embed">
+        <iframe
+          src={`https://www.youtube.com/embed/${video.youtube_id}`}
+          title={video.title}
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div className="video-info">
+        <h3>{video.title}</h3>
+        {video.description ? <p>{video.description}</p> : null}
+      </div>
     </div>
   )
 }
